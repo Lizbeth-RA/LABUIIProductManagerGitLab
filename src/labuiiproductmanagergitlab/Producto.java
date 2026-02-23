@@ -1,0 +1,26 @@
+package labuiiproductmanagergitlab;
+
+/**
+ * Unidad II – Laboratorio No. 7- POO + Control de versiones con GIT
+ * Lizbeth Rodríguez Avelar
+ * @author LITHRZ
+ */
+public class Producto 
+{
+    private String nombre;
+    private double precio;
+
+    public Producto(String nombre, double precio) 
+    {
+        this.nombre = nombre;
+        this.precio = precio;
+    }
+    
+    public void mostrarInformacion()
+    {
+        System.out.println("Producto: " + nombre);
+        System.out.println("Precio: $" + precio);
+    }
+    
+    
+}
